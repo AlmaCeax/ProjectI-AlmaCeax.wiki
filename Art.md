@@ -1,3 +1,4 @@
+Art (25%):
 - Mood analysis: analysis of the game art mood (humoristic, sci-fi, ...) along with concept art.
 - Sprites: All spritesheets​ as png with transparency: characters, items explosions, etc. This
 should include all animations and be ordered correctly (no memory dumps).
