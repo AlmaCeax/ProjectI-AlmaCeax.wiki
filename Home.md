@@ -30,6 +30,8 @@ X-Multiply is an arcade video game Shoot 'em Up horizontal developed by Irem, a 
 [Github account](https://github.com/CereVenteo)
 
 ***
+## Index
+
 [1. Welcome Page](https://github.com/AlmaCeax/ProjectI-AlmaCeax/wiki)
 
 [2. General Análysis](https://github.com/AlmaCeax/ProjectI-AlmaCeax/wiki/2.-General-analysis)
