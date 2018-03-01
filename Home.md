@@ -11,16 +11,17 @@ X-Multiply is an arcade video game Shoot 'em Up horizontal developed by Irem, a 
 ![AlmaCeax Screenshot](https://github.com/AlmaCeax/ProjectI-AlmaCeax/blob/master/Wiki/0.Home/team.jpeg)
 
 ### Management: Marc Guillén Saltó
-![Marc Guillén Screenshot](https://proyectoalmaceax.slack.com/messages/C96QPDB1P/apps/A0F7YS2SX/)
-
+![Marc Guillén Screenshot](https://github.com/AlmaCeax/ProjectI-AlmaCeax/blob/master/Wiki/0.Home/cere.jpg)
 [Github account](https://github.com/Marcgs96)
 
 
 ### Art/Design: Alejandro París 
+![Alejandro París Screenshot](https://github.com/AlmaCeax/ProjectI-AlmaCeax/blob/master/Wiki/0.Home/cere.jpg)
 [Github account](https://github.com/AlejandroParis)
 
 
 ### Code: Axel Alavedra Cabello
+![Axel Alavedra Screenshot](https://github.com/AlmaCeax/ProjectI-AlmaCeax/blob/master/Wiki/0.Home/cere.jpg)
 [Github account](https://github.com/AxelAlavedra)
 
 
